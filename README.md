@@ -1,1 +1,1 @@
-- [Mermaid](./mermaid.md)
+- [Mermaid](./Mermaid.md)
